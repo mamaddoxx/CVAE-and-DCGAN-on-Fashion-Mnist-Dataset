@@ -1,1 +1,15 @@
-This project focuses on generating and reconstructing images using deep generative models. It compares Variational Autoencoders (VAE) and Conditional Variational Autoencoders (CVAE) on the Fashion-MNIST dataset. The models are trained to learn latent space representations and generate new, realistic images based on these learned distributions. Additionally, a Deep Convolutional GAN (DCGAN) is implemented and trained on the same dataset to generate high-quality synthetic images. The project provides insights into the performance of VAEs and GANs, showcasing their capabilities in image generation and reconstruction.
+# Fashion-MNIST Generative Models
+
+Comparison of VAE, conditional VAE (CVAE), and DCGAN for image generation and reconstruction on Fashion-MNIST.
+
+## Models
+
+- VAE: image reconstruction and latent-space sampling
+- CVAE: class-conditioned image generation
+- DCGAN: adversarial image generation
+
+## Notebook
+
+[Training and experiments](PushToGit_VAE%20and%20GAN.ipynb)
+
+Open the notebook in Jupyter to view the training workflow and generated samples.
